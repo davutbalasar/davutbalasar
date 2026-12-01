@@ -1,5 +1,20 @@
-## 📊 My Code Stats
+name: Profile Summary Cards
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=davutbalasar&layout=compact&hide_title=false)
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api/?username=davutbalasar&show_icons=true)
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
