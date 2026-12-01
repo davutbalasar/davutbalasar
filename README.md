@@ -1,6 +1,6 @@
-# Hi, I'm Davut 👋
+# Hi, I'm Davut
 
-## 📊 Code Stats
+## Code Stats
 
 <p align="center">
   <img src="./profile-summary-card-output/default/2-most-commit-language.svg" width="49%" />
