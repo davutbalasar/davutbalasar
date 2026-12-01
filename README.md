@@ -1,20 +1,11 @@
-name: Profile Summary Cards
+# Hi, I'm Davut 👋
 
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+## 📊 Code Stats
 
-permissions:
-  contents: write
+<p align="center">
+  <img src="./profile-summary-card-output/default/2-most-commit-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/default/1-repos-per-language.svg" width="49%" />
+</p>
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
+<p align="center">
+  <img src="./profile-summary-card-output/default/3-stats.sv
